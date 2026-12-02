@@ -201,7 +201,9 @@ public class MemberPaymentForm extends VerticalLayout implements HasUrlParameter
 	    	      	                    Notification notification = Notification.show("Payment Successful");
 	    	      	                    notification.addThemeVariants(NotificationVariant.LUMO_SUCCESS);
 									    System.out.println("Member Id = " + idpassed);
-									    System.out.println("Payment Successful");
+							 		    System.out.println("Payment Successful");
+									  System.out.println("Payment Type " + mb.getpaymentType());  /*  added 12/2/26 **/
+
 
 	    	                 
 	    	      	                   UI.getCurrent().navigate(GridtobeView.class);
